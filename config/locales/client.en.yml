@@ -1,0 +1,14 @@
+en:
+  js:
+    hans_signal:
+      request_button: "Call Hans"
+      request_submitted: "Hans called (%{emoji} idx %{index})"
+      request_submitted_no_emoji: "Hans called (idx %{index})"
+      index_label: "Index"
+      emoji_label: "Emoji"
+      emoji_placeholder: "📣"
+      signal_button: "Hans Signal (%{count} · idx %{sum})"
+      signal_triggered: "Hans Signal ACTIVE (%{count} · idx %{sum})"
+      signal_empty: "Hans Signal (0)"
+      acknowledge_success: "Hans Signal acknowledged."
+      error_generic: "Could not process Hans Signal request."

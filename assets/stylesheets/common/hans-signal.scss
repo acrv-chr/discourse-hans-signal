@@ -1,0 +1,29 @@
+.hans-signal-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hans-signal-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.hans-signal-custom-img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  border-radius: 3px;
+}
+
+.hans-signal-emoji-input {
+  width: 3rem;
+  text-align: center;
+  margin: 0;
+}
+
+.hans-signal-index-input {
+  width: 4.5rem;
+  margin: 0;
+}

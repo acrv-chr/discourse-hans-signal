@@ -1,0 +1,11 @@
+en:
+  site_settings:
+    hans_signal_enabled: "Enable the Hans Signal feature."
+    hans_signal_user_ids: "Pipe-delimited list of numeric user IDs who are Hans (receive the Hans Signal indicator and can acknowledge requests)."
+    hans_signal_max_index: "Maximum integer value allowed for the Hans Signal index input."
+    hans_signal_cooldown_hours: "Hours a user must wait before calling Hans again."
+    hans_signal_threshold: "Aggregate index sum required to switch the Hans Signal button into the 'triggered' state."
+    hans_signal_image_idle: "Custom image shown on the Hans Signal button when there are 0 active requests."
+    hans_signal_image_pending: "Custom image shown when active requests exist but the index sum is below the threshold."
+    hans_signal_image_triggered: "Custom image shown when the index sum meets or exceeds the threshold."
+    hans_signal_jingle_audio: "Audio file (.mp3/.wav/.ogg) played when the Hans Signal threshold is met in Hans's Latest Topics view."

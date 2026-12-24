@@ -1,0 +1,40 @@
+plugins:
+  hans_signal_enabled:
+    default: false
+    client: true
+  hans_signal_user_ids:
+    type: list
+    list_type: simple
+    default: ""
+    client: false
+  hans_signal_max_index:
+    default: 100
+    min: 1
+    max: 10000
+    client: true
+  hans_signal_cooldown_hours:
+    default: 24
+    min: 1
+    max: 720
+    client: false
+  hans_signal_threshold:
+    default: 50
+    min: 1
+    max: 100000
+    client: true
+  hans_signal_image_idle:
+    type: upload
+    default: ""
+    client: true
+  hans_signal_image_pending:
+    type: upload
+    default: ""
+    client: true
+  hans_signal_image_triggered:
+    type: upload
+    default: ""
+    client: true
+  hans_signal_jingle_audio:
+    type: upload
+    default: ""
+    client: true
