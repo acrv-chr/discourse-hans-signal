@@ -1,14 +1,16 @@
 en:
   js:
     hans_signal:
-      request_button: "Call Hans"
-      request_submitted: "Hans called (%{emoji} idx %{index})"
-      request_submitted_no_emoji: "Hans called (idx %{index})"
-      index_label: "Index"
-      emoji_label: "Emoji"
-      emoji_placeholder: "📣"
-      signal_button: "Hans Signal (%{count} · idx %{sum})"
-      signal_triggered: "Hans Signal ACTIVE (%{count} · idx %{sum})"
-      signal_empty: "Hans Signal (0)"
-      acknowledge_success: "Hans Signal acknowledged."
-      error_generic: "Could not process Hans Signal request."
+      call: "Call Hans"
+      already_called: "You have already called Hans"
+      waiting:
+        one: "%{count} more call needed to wake Hans"
+        other: "%{count} more calls needed to wake Hans"
+      triggered: "Hans has been called!"
+      index_label: "Nonsense level"
+      emoji_label: "Emoji (optional)"
+      reveal:
+        one: "%{names} wants a new topic tuned to %{level}."
+        other: "%{names} want a new topic tuned to %{level}."
+      reveal_confirm: "On it!"
+      reveal_cancel: "Later"

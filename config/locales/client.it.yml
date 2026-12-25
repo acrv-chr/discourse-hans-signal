@@ -1,0 +1,16 @@
+it:
+  js:
+    hans_signal:
+      call: "Chiama Hans"
+      already_called: "Hai già chiamato Hans"
+      waiting:
+        one: "Manca %{count} chiamata per svegliare Hans"
+        other: "Mancano %{count} chiamate per svegliare Hans"
+      triggered: "Hans è stato chiamato!"
+      index_label: "Livello di nonsense"
+      emoji_label: "Emoji (facoltativa)"
+      reveal:
+        one: "%{names} desidera un nuovo topic tarato a %{level}."
+        other: "%{names} desiderano un nuovo topic tarato a %{level}."
+      reveal_confirm: "Arrivo!"
+      reveal_cancel: "Dopo"
