@@ -1,11 +1,20 @@
 en:
   site_settings:
     hans_signal_enabled: "Enable the Hans Signal feature."
-    hans_signal_user_ids: "Pipe-delimited list of numeric user IDs who are Hans (receive the Hans Signal indicator and can acknowledge requests)."
-    hans_signal_max_index: "Maximum integer value allowed for the Hans Signal index input."
+    hans_signal_user_ids: "Numeric user IDs of whoever is Hans. They see the signal and can answer it."
+    hans_signal_required_callers: "How many different users must call Hans before the signal lights up."
+    hans_signal_max_index: "Highest nonsense level a caller can ask for."
     hans_signal_cooldown_hours: "Hours a user must wait before calling Hans again."
-    hans_signal_threshold: "Aggregate index sum required to switch the Hans Signal button into the 'triggered' state."
-    hans_signal_image_idle: "Custom image shown on the Hans Signal button when there are 0 active requests."
-    hans_signal_image_pending: "Custom image shown when active requests exist but the index sum is below the threshold."
-    hans_signal_image_triggered: "Custom image shown when the index sum meets or exceeds the threshold."
-    hans_signal_jingle_audio: "Audio file (.mp3/.wav/.ogg) played when the Hans Signal threshold is met in Hans's Latest Topics view."
+    hans_signal_image_idle: "Image shown when nobody has called Hans. Defaults to a butterfly."
+    hans_signal_image_pending: "Image shown when some users have called Hans, but not enough. Defaults to a butterfly."
+    hans_signal_image_triggered: "Image shown when enough users have called Hans. Defaults to a würstel."
+    hans_signal_jingle_audio: "Jingle (.mp3, .wav or .ogg) played when the signal lights up."
+  hans_signal:
+    errors:
+      hans_cannot_call: "Hans can't call Hans."
+      only_hans: "Only Hans can answer the signal."
+      invalid_index: "The nonsense level must be a whole number between 1 and %{max}."
+      invalid_emoji: "Please use a single emoji."
+      cooldown:
+        one: "You have already called Hans. Try again in %{count} hour."
+        other: "You have already called Hans. Try again in %{count} hours."
