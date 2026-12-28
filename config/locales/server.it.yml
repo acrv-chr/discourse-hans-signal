@@ -1,0 +1,20 @@
+it:
+  site_settings:
+    hans_signal_enabled: "Attiva l'Hans Signal."
+    hans_signal_user_ids: "ID numerici degli utenti che sono Hans. Vedono il segnale e possono rispondere."
+    hans_signal_required_callers: "Quanti utenti diversi devono chiamare Hans prima che il segnale si accenda."
+    hans_signal_max_index: "Livello massimo di nonsense che si può chiedere."
+    hans_signal_cooldown_hours: "Ore da aspettare prima di poter chiamare di nuovo Hans."
+    hans_signal_image_idle: "Immagine mostrata quando nessuno ha chiamato Hans. Se vuota, una farfallina."
+    hans_signal_image_pending: "Immagine mostrata quando qualcuno ha chiamato Hans, ma non abbastanza utenti. Se vuota, una farfallina."
+    hans_signal_image_triggered: "Immagine mostrata quando abbastanza utenti hanno chiamato Hans. Se vuota, un würstel."
+    hans_signal_jingle_audio: "Jingle (.mp3, .wav o .ogg) riprodotto quando il segnale si accende."
+  hans_signal:
+    errors:
+      hans_cannot_call: "Hans non può chiamare Hans."
+      only_hans: "Solo Hans può rispondere al segnale."
+      invalid_index: "Il livello di nonsense deve essere un numero intero tra 1 e %{max}."
+      invalid_emoji: "Usa una sola emoji."
+      cooldown:
+        one: "Hai già chiamato Hans. Riprova tra %{count} ora."
+        other: "Hai già chiamato Hans. Riprova tra %{count} ore."
